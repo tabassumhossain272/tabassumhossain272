@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Tabassum Hossain 👋
 
-<!--
-**tabassumhossain272/tabassumhossain272** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Web Developer | Frontend & Backend Development
 
-Here are some ideas to get you started:
+I'm a Web Developer passionate about building clean, responsive, and functional web applications. I enjoy writing structured code, solving problems, and continuously learning modern web technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+
+- **Frontend:** HTML5, CSS3, JavaScript
+- **Backend:** PHP, Laravel
+- **Tools:** Git, GitHub, VS Code
+- **Development:** Responsive Web Design, REST APIs, Web Application Development
+
+### 🚀 What I Focus On
+
+- Building responsive websites and web applications
+- Writing clean, maintainable code
+- Developing backend functionality with PHP and Laravel
+- Creating user-friendly web experiences
+- Continuously improving my development skills
+
+### 📂 Featured Projects
+
+Projects and practical development work will be showcased here as they are completed.
+
+### 📊 GitHub Activity
+
+I use GitHub to manage my projects, track development progress, and share my coding work.
+
+### 🤝 Connect With Me
+
+- **LinkedIn:** [Your LinkedIn URL]
+- **GitHub:** [Your GitHub URL]
+
+---
+
+*Always learning. Always building. Always improving.*
